@@ -23,7 +23,7 @@ tags:
   - "spirit-island"
   - "love-letter"
 coverImage: "https://img.hexagamers.com/hexagamers-reviews/best-board-game-deals-black-friday-cyber-monday-2026.webp"
-lastModified: 2026-11-26
+lastModified: 2026-11-27
 description: "The best Black Friday and Cyber Monday 2026 board game deals: the biggest Amazon discounts on games we love, sorted by genre, plus sales at other stores."
 ---
 
@@ -292,7 +292,7 @@ If one of those is on your list, check the other stores below. Some of them run 
 
 ## Black Friday Sales at Other Board Game Stores
 
-Amazon isn't the only place with deals. We checked the big chains, the hobby stores and a bunch of publisher webstores. Below are only the sales we could confirm for **2026** on November 26. Some stores hadn't announced anything yet, and a few always wait until Friday morning. Sale terms change just as fast as prices, so check the store's own page before you order.
+Amazon isn't the only place with deals. We checked the big chains, the hobby stores and a bunch of publisher webstores. Below are only the sales we could confirm for **2026**. We first checked on November 26, then rechecked the stores that hadn't announced anything on Black Friday morning, November 27. Sale terms change just as fast as prices, so check the store's own page before you order.
 
 ### Big Stores
 
@@ -310,9 +310,11 @@ Amazon isn't the only place with deals. We checked the big chains, the hobby sto
 
 **[Noble Knight Games](https://www.nobleknight.com/).** The Black Friday promo is mostly about shipping: free US shipping over $99, plus capped rates to Canada, the UK and the EU. It's also running a Holiday Sale and an Asmodee sale. Noble Knight sells out-of-print games too, so it's a good place to look for something older.
 
-**[Board Game Bliss](https://www.boardgamebliss.com/) (Canada).** The Canadian store calls this its biggest sale of the year, starting at midnight Eastern on November 27. The discount wasn't posted yet when we checked. Canadian readers, most of the Amazon.com deals above won't ship to you at these prices.
+**[Board Game Bliss](https://www.boardgamebliss.com/) (Canada).** The Canadian store calls this its biggest sale of the year, and it went live at midnight Eastern on November 27 with more than 3,000 games marked down. Shipping is free over $175 in Ontario and Quebec. Canadian readers, most of the Amazon.com deals above won't ship to you at these prices.
 
 **[Zatu Games](https://www.zatu.com/) (UK).** The Black Friday sale is live, with sections for games under £5, £10, £25 and £50. The standing ZATU3 and ZATU5 codes take a little more off when you buy three or five games.
+
+**[401 Games](https://store.401games.ca/) (Canada).** The other big Canadian store runs its Black Friday/Cyber Monday sale from 12am Eastern on November 27 until 11:59pm Eastern on November 30, with a Black Friday Doorcrashers section and a separate board game sale section. 401 doesn't post its discounts ahead of time. They appear when the sale starts and come off automatically at checkout, and they can't be stacked with other codes, including loyalty codes. Sale orders can't be changed or cancelled and will ship slower than usual, so read its [Black Friday policies](https://store.401games.ca/pages/black-friday-cyber-monday-boxing-day-policies) before you check out.
 
 ### Publisher Webstores
 
@@ -328,9 +330,14 @@ Amazon isn't the only place with deals. We checked the big chains, the hobby sto
 
 **[Stonemaier Games](https://stonemaiergames.com/).** No Black Friday sale, which is normal for them. Stonemaier has a few standing markdowns and a 20-day price guarantee, and that's it. Buy Wingspan or Scythe wherever it's cheapest.
 
-### Still Waiting On
+### No Sale We Could Find
 
-When we checked, **CoolStuffInc**, **GameNerdz**, **401 Games**, **Czech Games Edition** and **CMON** hadn't posted a 2026 Black Friday sale that we could confirm. Most of them have run sales in past years, so check back on Friday morning. We'll update this page if anything big turns up.
+We rechecked these on Black Friday morning:
+
+- **[GameNerdz](https://www.gamenerdz.com/)** has no Black Friday sale on its site this year, and its usual Black Friday page is gone. Its regular [sale and clearance section](https://www.gamenerdz.com/sale) is still there.
+- **[Czech Games Edition](https://czechgames.com/)** has no 2026 sale. Its webstore is at regular prices, and the newest Black Friday post on its site is from last year. Codenames is about 20% off on Amazon (see [Party Games](#party-games) above), which is the best CGE deal we found.
+- **[CMON](https://www.cmon.com/)** hasn't announced a sale for its main store. CMON Japan's webshop is running one from November 27 to December 4, but that's the Japanese store. Marvel Zombies is about 40% off on Amazon (see [Big Box and Thematic Games](#big-box-and-thematic-games) above).
+- **[CoolStuffInc](https://www.coolstuffinc.com/)** is the one we couldn't confirm. Its site wouldn't load for us on Friday morning, and the coupon sites listing its "Black Friday deals" contradict each other. It has run Black Friday sales in past years, so it's worth a look yourself.
 
 ---
 

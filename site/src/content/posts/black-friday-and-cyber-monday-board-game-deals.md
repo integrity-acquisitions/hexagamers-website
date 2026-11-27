@@ -14,6 +14,8 @@ coverImage: "https://img.hexagamers.com/hexagamers-articles/black-friday-and-cyb
 description: "Looking for a new game over the holidays? Black Friday and Cyber Monday are prime weekends to pick one up — or find a great gift for someone on your list."
 ---
 
+> **Looking for this year's deals?** This post is from 2017, so every sale below ended long ago. For current discounts, see our [Best Board Game Deals: Black Friday & Cyber Monday 2026](/best-board-game-deals-black-friday-cyber-monday-2026/) guide, which covers Amazon and more than a dozen other stores.
+
 Looking for a new game over the holidays? Black Friday and Cyber Monday are prime weekends to pick one up — or find a great gift for someone on your list.
 
 We compiled deals from the sites we frequent most. Prices change constantly and vary by region, so we've listed what was confirmed at the time — always shop around, since a "deal" somewhere might be regular price elsewhere.
