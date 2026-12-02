@@ -241,7 +241,7 @@ The limitation is real though: it needs at least four to work properly, and the 
 
 ## A Few We Left Off
 
-**Legacy and campaign games, all of them.** Gloomhaven has 95 scenarios and Pandemic Legacy runs 24 sessions, and both are superb. But they're finite by design. You play the content and then it's done, and what you're left with is a box with stickers on it. That's an enormous amount of gaming for the money, just not the same product as a game that regenerates. If that's what you're after, our [best cooperative board games](/best-cooperative-board-games/) list covers that ground properly.
+**Legacy and campaign games, all of them.** Gloomhaven has 95 scenarios and Pandemic Legacy runs 24 sessions, and both are superb. But they're finite by design. You play the content and then it's done, and what you're left with is a box with stickers on it. That's an enormous amount of gaming for the money, just not the same product as a game that regenerates. If that's what you're after, our [best legacy board games](/best-legacy-board-games/) list covers that ground properly, and so does our [best cooperative board games](/best-cooperative-board-games/) list.
 
 **Catan.** It shuffles its board every game, which is the thing people point at, but the strategic questions barely change between setups. It's a great gateway game and we've [written plenty about it](/catan-review/). It isn't a twenty-plays game.
 
